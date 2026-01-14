@@ -1,0 +1,22 @@
+# Environment
+.env
+.env.*
+
+# Generated files
+*.xml
+bank_statement*.xml
+
+# Ruby
+*.gem
+.bundle/
+vendor/bundle/
+
+# IDE/Editor
+.beans/
+.beans.yml
+.idea/
+*.swp
+*~
+
+# macOS
+.DS_Store
